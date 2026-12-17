@@ -1,0 +1,69 @@
+
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  profile-Card {
+    width: 340px;
+    padding: 30px 25px;
+    text-align: center;
+    background: white;
+    border: 2px solid #dce3ec;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+  
+  }
+
+  profile-Image {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #d86c9a;
+    margin-bottom: 15px;
+  }
+br
+  profileName {
+    margin: 14px 0 4px;
+    color: #243247;
+  }
+br
+  profile-Role {
+    margin: 0 0 12px;
+    color: #52647a;
+    font-weight: bold;
+    font-size: medium;
+  }
+br
+  profile-Bio {
+    color: #52647a;
+    line-height: 1.5;
+  }
+
+  button {
+    width: 100%;
+    margin: 6px 3px;
+    padding: 10px 15px;
+    font-size: 0.9rem;
+    border: 0;
+    border-radius: 8px;
+    background: #d86c9a;
+    color: white;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #c05281;
+  }
+
+
+
+
+
